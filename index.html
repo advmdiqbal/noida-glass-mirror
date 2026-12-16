@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noida Glass and Mirror | All Types of Glass Fitting, Mirrors & Table Tops</title>
+    <meta name="description" content="All types of Glass Fitting & Mirror Work in Noida & Greater Noida. Toughened Glass Partitions, LED Mirrors, Glass Table Tops, Window Glass, Shower Enclosures & Aluminium Fittings. Call 9355546116.">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0b1120;
+            --secondary: #1e293b;
+            --accent: #0284c7;
+            --accent-hover: #0369a1;
+            --whatsapp: #16a34a;
+            --whatsapp-hover: #15803d;
+            --light: #f8fafc;
+            --text: #334155;
+            --border: #e2e8f0;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            color: var(--text);
+            background-color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background: rgba(11, 17, 32, 0.96);
+            backdrop-filter: blur(12px);
+            color: #fff;
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            color: #fff;
+            text-decoration: none;
+        }
+        .logo span {
+            color: #38bdf8;
+        }
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
+        .nav-links a.link {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+        .nav-links a.link:hover {
+            color: #38bdf8;
+        }
+        .nav-cta {
+            background: var(--accent);
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+        .nav-cta:hover {
+            background: var(--accent-hover);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(11, 17, 32, 0.84), rgba(11, 17, 32, 0.92)), 
+                        url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            color: #fff;
+            padding: 85px 5% 95px;
+            text-align: center;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.16);
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4);
+            padding: 7px 18px;
+            border-radius: 50px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .hero h1 {
+            font-size: 2.75rem;
+            font-weight: 800;
+            line-height: 1.18;
+            max-width: 900px;
+            margin: 0 auto 20px;
+        }
+        .hero h1 span {
+            color: #38bdf8;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            max-width: 740px;
+            margin: 0 auto 35px;
+        }
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            padding: 15px 28px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+        .btn-call {
+            background: var(--accent);
+            color: #fff;
+            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.35);
+        }
+        .btn-call:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+        .btn-wa {
+            background: var(--whatsapp);
+            color: #fff;
+            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.35);
+        }
+        .btn-wa:hover {
+            background: var(--whatsapp-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Fitting Highlight Strip */
+        .fitting-banner {
+            background: #0284c7;
+            color: #fff;
+            text-align: center;
+            padding: 14px 5%;
+            font-weight: 700;
+            font-size: 0.98rem;
+            letter-spacing: 0.3px;
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background: var(--light);
+            padding: 28px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+        .trust-item h3 {
+            color: var(--primary);
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+        .trust-item p {
+            font-size: 0.88rem;
+            color: #64748b;
+        }
+
+        /* Services Section */
+        .section {
+            padding: 75px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+        .section-title h2 {
+            font-size: 2.05rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        .section-title p {
+            color: #64748b;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+        }
+        .card img {
+            width: 100%;
+            height: 215px;
+            object-fit: cover;
+        }
+        .card-body {
+            padding: 22px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card-tag {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 5px;
+            margin-bottom: 8px;
+            width: fit-content;
+        }
+        .card-body h3 {
+            font-size: 1.18rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .card-body p {
+            font-size: 0.93rem;
+            color: #475569;
+            margin-bottom: 16px;
+        }
+        .card-link {
+            color: var(--whatsapp);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 0.92rem;
+        }
+
+        /* Work Gallery */
+        .gallery-section {
+            background: var(--light);
+            padding: 75px 5%;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item {
+            position: relative;
+            border-radius: 14px;
+            overflow: hidden;
+            height: 245px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            background: var(--primary);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.4s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.06);
+            opacity: 0.85;
+        }
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(11, 17, 32, 0.95));
+            color: #fff;
+            padding: 25px 15px 13px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .gallery-caption span {
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+        .gallery-caption a {
+            background: var(--whatsapp);
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 6px 11px;
+            border-radius: 6px;
+        }
+
+        /* Why Choose Us / All Fitting Highlight */
+        .features-box {
+            background: var(--primary);
+            color: #fff;
+            border-radius: 18px;
+            padding: 45px 6%;
+            margin: 65px auto;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            align-items: center;
+        }
+        .features-box h2 {
+            font-size: 1.85rem;
+            margin-bottom: 15px;
+        }
+        .features-box h2 span {
+            color: #38bdf8;
+        }
+        .features-list {
+            list-style: none;
+        }
+        .features-list li {
+            margin-bottom: 12px;
+            padding-left: 26px;
+            position: relative;
+            color: #e2e8f0;
+        }
+        .features-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #38bdf8;
+            font-weight: 800;
+        }
+
+        /* FAQ Section */
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .faq-item {
+            background: var(--light);
+            border: 1px solid var(--border);
+            padding: 22px;
+            border-radius: 12px;
+        }
+        .faq-item h4 {
+            color: var(--primary);
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+        }
+        .faq-item p {
+            font-size: 0.92rem;
+            color: #475569;
+        }
+
+        /* Direct CTA Banner */
+        .direct-cta {
+            background: linear-gradient(135deg, #0284c7, #0b1120);
+            color: #fff;
+            text-align: center;
+            padding: 70px 5%;
+        }
+        .direct-cta h2 {
+            font-size: 2.15rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+        .direct-cta p {
+            color: #e2e8f0;
+            max-width: 640px;
+            margin: 0 auto 30px;
+            font-size: 1.05rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 35px 5% 85px;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+        footer strong {
+            color: #fff;
+        }
+
+        /* Floating WhatsApp Button (Desktop) */
+        .floating-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: var(--whatsapp);
+            color: #fff;
+            padding: 14px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
+            z-index: 998;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+        .floating-wa:hover {
+            background: var(--whatsapp-hover);
+            transform: scale(1.05);
+        }
+
+        /* Sticky Mobile Bottom Bar */
+        .mobile-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            z-index: 999;
+            box-shadow: 0 -4px 15px rgba(0,0,0,0.2);
+        }
+        .mobile-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 16px;
+            color: #fff;
+            font-weight: 800;
+            text-decoration: none;
+            font-size: 1.02rem;
+        }
+        .m-call { background: var(--accent); }
+        .m-wa { background: var(--whatsapp); }
+
+        @media (min-width: 768px) {
+            .mobile-bar { display: none; }
+            footer { padding-bottom: 35px; }
+        }
+        @media (max-width: 767px) {
+            .nav-links a.link, .floating-wa { display: none; }
+            .hero h1 { font-size: 1.95rem; }
+            .btn { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <a href="#" class="logo">NOIDA <span>GLASS & MIRROR</span></a>
+        <div class="nav-links">
+            <a href="#services" class="link">Services</a>
+            <a href="#gallery" class="link">Designs</a>
+            <a href="#faq" class="link">FAQ</a>
+            <a href="tel:+919355546116" class="nav-cta">📞 9355546116</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="badge">Complete Glass & Mirror Supply + Expert Fitting in Noida & Greater Noida</div>
+        <h1>All Types of <span>Glass Fitting</span>, Mirrors, Table Tops & Window Glass</h1>
+        <p>From Custom Glass Table Tops, Window Glass & Designer LED Mirrors to Toughened Glass Partitions, Shower Enclosures & Aluminium Fittings — Complete Supply & Professional Fitting at Direct Rates.</p>
+        <div class="hero-buttons">
+            <a href="tel:+919355546116" class="btn btn-call">📞 Call Now: 9355546116</a>
+            <a href="https://wa.me/919355546116?text=Hello%20Noida%20Glass%20and%20Mirror,%20I%20need%20a%20quote%20for%20glass/mirror%20fitting." class="btn btn-wa">💬 Direct WhatsApp Message</a>
+        </div>
+    </section>
+
+    <!-- Highlight Strip -->
+    <div class="fitting-banner">
+        🛠️ Specialists in All Types of Residential & Commercial Glass Fitting • Free Doorstep Measurement
+    </div>
+
+    <!-- Trust Highlights -->
+    <div class="trust-bar">
+        <div class="trust-item">
+            <h3>🛠️ Complete Fitting Service</h3>
+            <p>Precision installation for every glass type</p>
+        </div>
+        <div class="trust-item">
+            <h3>📏 Free Site Measurement</h3>
+            <p>Doorstep visit & exact size consultation</p>
+        </div>
+        <div class="trust-item">
+            <h3>🛡️ ISI Toughened Glass</h3>
+            <p>High-strength safety glass & branded hardware</p>
+        </div>
+        <div class="trust-item">
+            <h3>💰 Direct Factory Rates</h3>
+            <p>Glass cutting, polishing & fitting under one roof</p>
+        </div>
+    </div>
+
+    <!-- Services Section (6 Complete Services) -->
+    <section class="section" id="services">
+        <div class="section-title">
+            <h2>Our Glass, Mirror & Fitting Services</h2>
+            <p>We supply, custom-cut, polish, and professionally install all types of glass and mirror work for homes, offices, and shops.</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- 1. Glass Table Tops -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=800&q=80" alt="Glass Table Top Fitting">
+                <div class="card-body">
+                    <div>
+                        <span class="card-tag">Custom Size & Shape</span>
+                        <h3>Glass Table Tops & Shelves</h3>
+                        <p>8mm, 10mm & 12mm toughened and bevelled glass tops for dining tables, center tables, office desks, and corner glass shelves.</p>
+                    </div>
+                    <a href="https://wa.me/919355546116?text=Hello,%20I%20want%20rate%20for%20Glass%20Table%20Top" class="card-link">💬 WhatsApp for Table Top Rate →</a>
+                </div>
+            </div>
+
+            <!-- 2. Window Glass Fitting -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Window Glass Fitting & Replacement">
+                <div class="card-body">
+                    <div>
+                        <span class="card-tag">New Fitting & Repair</span>
+                        <h3>Window & Door Glass Fitting</h3>
+                        <p>All types of clear, frosted, tinted, reflective, and soundproof glass fitting & replacement for wooden, aluminium, and UPVC windows.</p>
+                    </div>
+                    <a href="https://wa.me/919355546116?text=Hello,%20I%20need%20Window%20Glass%20Fitting%20/%20Replacement" class="card-link">💬 WhatsApp for Window Glass →</a>
+                </div>
+            </div>
+
+            <!-- 3. Designer & LED Mirrors -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=800&q=80" alt="Designer Mirror Fitting">
+                <div class="card-body">
+                    <div>
+                        <span class="card-tag">Supply + Wall Fitting</span>
+                        <h3>Designer & LED Mirrors</h3>
+                        <p>Touch-sensor LED bathroom mirrors, full-length dressing mirrors, bevelled wall mirrors, and custom shapes for homes & salons.</p>
+                    </div>
+                    <a href="https://wa.me/919355546116?text=Hello,%20I%20want%20rate%20for%20Designer%20LED%20Mirrors" class="card-link">💬 WhatsApp for Mirror Rate →</a>
+                </div>
+            </div>
+
+            <!-- 4. Toughened Glass Partitions -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Toughened Glass Partition">
+                <div class="card-body">
+                    <div>
+                        <span class="card-tag">Heavy-Duty Fitting</span>
+                        <h3>Toughened Glass Partitions</h3>
+                        <p>Frameless 10mm & 12mm toughened glass office cabins, shopfronts, sliding doors, and Ozone/Dorma hydraulic patch fittings.</p>
+                    </div>
+                    <a href="https://wa.me/919355546116?text=Hello,%20I%20want%20rate%20for%20Toughened%20Glass%20Partitions" class="card-link">💬 WhatsApp for Partition Rate →</a>
+                </div>
+            </div>
+
+            <!-- 5. Bathroom Shower Enclosures -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Bathroom Shower Glass">
+                <div class="card-body">
+                    <div>
+                        <span class="card-tag">Water-Tight Fitting</span>
+                        <h3>Bathroom Shower Enclosures</h3>
+                        <p>Modern hinged and sliding glass shower cubicles with rust-proof SS304 hardware and leak-proof magnetic seals.</p>
+                    </div>
+                    <a href="https://wa.me/919355546116?text=Hello,%20I%20want%20rate%20for%20Bathroom%20Shower%20Enclosure" class="card-link">💬 WhatsApp for Shower Glass Rate →</a>
+                </div>
+            </div>
+
+            <!-- 6. Balcony Railing & Aluminium Work -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Glass Railing and Aluminium Fitting">
+                <div class="card-body">
+                    <div>
+                        <span class="card-tag">Complete Hardware & Fitting</span>
+                        <h3>Balcony Railing & Aluminium Work</h3>
+                        <p>Toughened glass balcony & staircase railings, aluminium slim profile partitions, spider glazing, and all types of glass repair.</p>
+                    </div>
+                    <a href="https://wa.me/919355546116?text=Hello,%20I%20want%20rate%20for%20Glass%20Railing%20and%20Aluminium%20Work" class="card-link">💬 WhatsApp for Railing Rate →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10-Photo Glass & Mirror Work Gallery -->
+    <section class="gallery-section" id="gallery">
+        <div class="gallery-container">
+            <div class="section-title">
+                <h2>Glass & Mirror Design Gallery</h2>
+                <p>Tap on WhatsApp below any design to ask for custom sizes & today's best fitting price.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=700&q=80" alt="Toughened Glass Table Top">
+                    <div class="gallery-caption">
+                        <span>Glass Dining Table Top</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20quote%20for%20Glass%20Table%20Top.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80" alt="Window Glass Fitting">
+                    <div class="gallery-caption">
+                        <span>Window Glass Fitting</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20Window%20Glass%20Fitting.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80" alt="Round LED Wall Mirror">
+                    <div class="gallery-caption">
+                        <span>LED Bathroom Mirror</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20liked%20LED%20Bathroom%20Mirror%20design.%20Please%20share%20price.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=80" alt="Office Toughened Glass Cabin">
+                    <div class="gallery-caption">
+                        <span>Office Glass Partition</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20quote%20for%20Office%20Glass%20Partition.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=80" alt="Frameless Shower Cubicle">
+                    <div class="gallery-caption">
+                        <span>Shower Glass Cubicle</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20quote%20for%20Shower%20Glass%20Cubicle.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80" alt="Balcony Toughened Glass Railing">
+                    <div class="gallery-caption">
+                        <span>Balcony Glass Railing</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20quote%20for%20Balcony%20Glass%20Railing.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=700&q=80" alt="Sliding Glass Door Partition">
+                    <div class="gallery-caption">
+                        <span>Sliding Glass Door</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20quote%20for%20Sliding%20Glass%20Door.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80" alt="Living Room Decorative Mirror">
+                    <div class="gallery-caption">
+                        <span>Decorative Wall Mirror</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20quote%20for%20Decorative%20Wall%20Mirror.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=80" alt="Staircase Glass Railing">
+                    <div class="gallery-caption">
+                        <span>Staircase Glass Railing</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20quote%20for%20Staircase%20Glass%20Railing.">WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=700&q=80" alt="Aluminium Slim Glass Partition">
+                    <div class="gallery-caption">
+                        <span>Aluminium Glass Fitting</span>
+                        <a href="https://wa.me/919355546116?text=Hi,%20I%20need%20quote%20for%20Aluminium%20Glass%20Fitting.">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Types of Glass Fitting Highlight Box -->
+    <div style="padding: 0 5%;">
+        <div class="features-box">
+            <div>
+                <h2>We Handle <span>All Types of Glass Fitting</span> & Repair Work</h2>
+                <p style="color: #cbd5e1; margin-bottom: 22px;">Whether it's a single broken window pane, a custom bevelled dining table top, or full office toughened glass fitting in Noida & Greater Noida — our expert fitting team handles everything cleanly and on time.</p>
+                <a href="tel:+919355546116" class="btn btn-call">📞 Book Free Site Visit</a>
+            </div>
+            <ul class="features-list">
+                <li>All Types of Glass Fitting (Wooden, Aluminium, UPVC & Frameless)</li>
+                <li>Custom Glass Table Tops (Round, Oval, Square & Bevelled Edge)</li>
+                <li>10mm & 12mm ISI Certified Toughened Glass Fitting</li>
+                <li>Saint-Gobain & ModiGuard Mirror Supply & Wall Installation</li>
+                <li>Hydraulic Patch Fitting, Door Closers & Spider Glazing</li>
+                <li>Frosted, Tinted, Fluted, Lacquered & Soundproof Glass</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq" style="padding-top: 20px;">
+        <div class="section-title">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h4>Do you fit single window glass or small table tops?</h4>
+                <p>Yes! No job is too small or too big. We do single window glass replacement, custom table tops, mirror hanging, as well as complete commercial glass fittings.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Do you provide free site measurement in Noida & Greater Noida?</h4>
+                <p>Yes, our technician visits your home, office, or shop in Noida, Greater Noida & Noida Extension for exact measurement and design consultation at zero extra cost.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Can I get a custom-size glass or LED mirror design?</h4>
+                <p>Yes, simply send a reference photo or rough size on our WhatsApp (+91 9355546116) and we will share the exact price and available options immediately.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Direct Call & WhatsApp Banner -->
+    <section class="direct-cta">
+        <h2>Need Any Glass or Mirror Fitting in Noida & Greater Noida?</h2>
+        <p>Send us your requirement or site photo on WhatsApp for an instant price estimate, or call directly for a free doorstep measurement.</p>
+        <div class="hero-buttons">
+            <a href="tel:+919355546116" class="btn btn-call">📞 Call Now: 9355546116</a>
+            <a href="https://wa.me/919355546116?text=Hello%20Noida%20Glass%20and%20Mirror,%20I%20want%20to%20book%20a%20free%20site%20visit%20/%20ask%20price." class="btn btn-wa">💬 Chat on WhatsApp Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>NOIDA GLASS AND MIRROR</strong></p>
+        <p style="margin: 8px 0;">All Types of Glass Fitting, Glass Table Tops, Window Glass, Designer Mirrors, Shower Enclosures & Aluminium Fittings</p>
+        <p>Service Areas: Noida, Greater Noida, Noida Extension & Delhi NCR | Call / WhatsApp: <strong>+91 9355546116</strong></p>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Desktop) -->
+    <a href="https://wa.me/919355546116?text=Hello%20Noida%20Glass%20and%20Mirror,%20I%20need%20a%20quote." class="floating-wa">💬 WhatsApp Us</a>
+
+    <!-- Sticky Mobile Call/WhatsApp Bar -->
+    <div class="mobile-bar">
+        <a href="tel:+919355546116" class="m-call">📞 Call Now</a>
+        <a href="https://wa.me/919355546116?text=Hello,%20I%20need%20a%20quote%20for%20Glass/Mirror%20work." class="m-wa">💬 WhatsApp</a>
+    </div>
+
+</body>
+</html>
